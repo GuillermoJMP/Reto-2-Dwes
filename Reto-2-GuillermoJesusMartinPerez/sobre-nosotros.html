@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NextHome - Sobre nosotros</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/sobre-nosotros.css" />
+  </head>
+
+  <body>
+    <!-- HEADER (igual que index) -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="index.html" aria-label="Ir a Inicio">
+          <span class="brand__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M3 10.5L12 3l9 7.5"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M5 9.8V21h14V9.8"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand__name">NextHome</span>
+        </a>
+
+        <button
+          class="nav-toggle js-nav-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav js-nav" aria-label="Menú principal">
+          <a class="nav__link" href="index.html">Inicio</a>
+          <a class="nav__link" href="catalogo-vivienda.html">Viviendas</a>
+          <a class="nav__link is-active" href="sobre-nosotros.html"
+            >Sobre nosotros</a
+          >
+          <a class="nav__link" href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <h1 class="hero__title">Sobre Nosotros</h1>
+
+          <p class="hero__subtitle">
+            En NextHome conectamos personas con hogares. Combinamos tecnología y asesoramiento cercano para que encuentres, compares y reserves tu vivienda con confianza.
+          </p>
+        </div>
+      </section>
+
+      <!-- IMAGEN GRANDE -->
+      <section class="section">
+        <div class="container">
+          <figure class="big-media">
+            <img
+              src="assets/img/about/about-cover.jpg"
+              alt="Equipo de NextHome revisando opciones de vivienda y atención al cliente"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+
+          <!-- 3 BLOQUES -->
+          <div class="three-cols">
+            <article class="mini-block">
+              <div class="mini-block__icon" aria-hidden="true"></div>
+              <h2 class="mini-block__title">Cercanía</h2>
+              <p class="mini-block__desc">
+                Te acompañamos desde la primera búsqueda hasta la reserva, resolviendo dudas y ayudándote a comparar opciones.
+              </p>
+            </article>
+
+            <article class="mini-block">
+              <div class="mini-block__icon" aria-hidden="true"></div>
+              <h2 class="mini-block__title">Transparencia</h2>
+              <p class="mini-block__desc">
+                Información clara: precio, ubicación y características visibles para que tomes decisiones con seguridad.
+              </p>
+            </article>
+
+            <article class="mini-block">
+              <div class="mini-block__icon" aria-hidden="true"></div>
+              <h2 class="mini-block__title">Rapidez</h2>
+              <p class="mini-block__desc">
+                Filtros y navegación sencilla para encontrar viviendas en minutos y solicitar una visita sin complicaciones.
+              </p>
+            </article>
+          </div>
+
+          <!-- MISIÓN -->
+          <section class="mission" aria-labelledby="missionTitle">
+            <h2 id="missionTitle" class="mission__title">Nuestra misión</h2>
+            <p class="mission__text">
+              Hacer que el proceso de búsqueda y compra/alquiler sea más simple, transparente y accesible. Queremos que cualquier persona pueda comparar viviendas de forma rápida, entender la información sin ambigüedades y dar el siguiente paso con confianza.
+            </p>
+
+            <ul class="mission__list">
+              <li>Mejorar la experiencia de usuario con una interfaz clara y coherente.</li>
+              <li>Aplicar criterios de accesibilidad para que la web sea usable por más personas.</li>
+              <li>Ofrecer información completa y recursos multimedia que faciliten la decisión.</li>
+            </ul>
+
+            <div class="mission__cta">
+              <a class="btn btn-primary" href="catalogo-vivienda.html">Ver viviendas</a>
+              <a class="btn btn-secondary" href="contacto.html">Hablar con nosotros</a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (igual que index, centrado) -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="footer__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M3 10.5L12 3l9 7.5"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M5 9.8V21h14V9.8"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="footer__name">NextHome</span>
+        </div>
+
+        <nav class="footer__nav" aria-label="Enlaces del pie">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo-vivienda.html">Viviendas</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="aviso-legal.html">Aviso legal</a>
+          <a href="politica-privacidad.html">Política de privacidad</a>
+        </nav>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>© 2025 NextHome. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/sobre-nosotros.js"></script>
+  </body>
+</html>

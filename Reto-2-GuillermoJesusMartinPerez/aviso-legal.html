@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NextHome - Aviso legal</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="assets/css/aviso-legal.css" />
+  </head>
+
+  <body>
+    <!-- HEADER (igual que index) -->
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="index.html" aria-label="Ir a Inicio">
+          <span class="brand__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M3 10.5L12 3l9 7.5"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M5 9.8V21h14V9.8"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="brand__name">NextHome</span>
+        </a>
+
+        <button
+          class="nav-toggle js-nav-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
+
+        <nav class="nav js-nav" aria-label="Menú principal">
+          <a class="nav__link" href="index.html">Inicio</a>
+          <a class="nav__link" href="catalogo-vivienda.html">Viviendas</a>
+          <a class="nav__link" href="sobre-nosotros.html">Sobre nosotros</a>
+          <a class="nav__link" href="contacto.html">Contacto</a>
+          <a class="nav__link is-active" href="aviso-legal.html">Aviso legal</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero">
+        <div class="container hero__inner">
+          <h1 class="hero__title">Aviso legal</h1>
+          <p class="hero__subtitle">
+            Información corporativa, condiciones de uso y responsabilidades del
+            sitio web <strong>NextHome</strong>. Este contenido se presenta con
+            fines académicos.
+          </p>
+          <nav class="toc" aria-label="Índice del aviso legal">
+            <ul class="toc__list">
+              <li><a class="toc__link" href="#identificacion">Identificación</a></li>
+              <li><a class="toc__link" href="#uso">Condiciones de uso</a></li>
+              <li><a class="toc__link" href="#propiedad">Propiedad intelectual</a></li>
+              <li><a class="toc__link" href="#responsabilidad">Responsabilidad</a></li>
+              <li><a class="toc__link" href="#enlaces">Enlaces externos</a></li>
+              <li><a class="toc__link" href="#privacidad">Privacidad</a></li>
+              <li><a class="toc__link" href="#jurisdiccion">Legislación y jurisdicción</a></li>
+              <li><a class="toc__link" href="#contacto">Contacto</a></li>
+            </ul>
+          </nav>
+        </div>
+      </section>
+
+      <!-- GRID DE SECCIONES -->
+      <section class="section">
+        <div class="container grid">
+          <article class="card" id="identificacion">
+            <h2 class="card__title">Identificación del titular</h2>
+            <div class="card__content">
+              <p>
+                <strong>NextHome</strong> es un proyecto académico de diseño web.
+                La información mostrada en esta web es demostrativa y no
+                corresponde a una empresa real.
+              </p>
+              <ul class="card__list">
+                <li><strong>Nombre comercial:</strong> NextHome</li>
+                <li><strong>Correo de contacto:</strong> contacto@nexthome.local</li>
+                <li><strong>Ámbito:</strong> Plataforma demostrativa de viviendas</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" id="uso">
+            <h2 class="card__title">Condiciones de uso</h2>
+            <div class="card__content">
+              <p>
+                El acceso y uso del sitio implica la aceptación de estas
+                condiciones. El usuario se compromete a utilizar la web de forma
+                lícita, sin realizar acciones que puedan dañar el servicio o a
+                terceros.
+              </p>
+              <details class="legal-item" open>
+                <summary class="legal-item__summary">Uso permitido</summary>
+                <div class="legal-item__body">
+                  <ul class="card__list">
+                    <li>Navegar por el catálogo y visualizar información.</li>
+                    <li>Enviar formularios de contacto/solicitud de manera responsable.</li>
+                  </ul>
+                </div>
+              </details>
+              <details class="legal-item">
+                <summary class="legal-item__summary">Uso no permitido</summary>
+                <div class="legal-item__body">
+                  <ul class="card__list">
+                    <li>Intentos de acceso no autorizado, scraping masivo o automatizado.</li>
+                    <li>Envío de contenido ofensivo, ilegal o malicioso.</li>
+                    <li>Manipulación o interferencia con el funcionamiento del sitio.</li>
+                  </ul>
+                </div>
+              </details>
+            </div>
+          </article>
+
+          <article class="card" id="propiedad">
+            <h2 class="card__title">Propiedad intelectual</h2>
+            <div class="card__content">
+              <p>
+                Salvo que se indique lo contrario, el diseño, estructura,
+                código fuente y recursos del proyecto son de uso académico.
+                Las marcas, nombres comerciales y logotipos mencionados pueden
+                pertenecer a sus respectivos titulares.
+              </p>
+              <p>
+                Queda prohibida la reproducción con fines comerciales sin
+                autorización.
+              </p>
+            </div>
+          </article>
+
+          <article class="card" id="responsabilidad">
+            <h2 class="card__title">Responsabilidad</h2>
+            <div class="card__content">
+              <p>
+                NextHome no garantiza la disponibilidad ininterrumpida del
+                servicio ni la ausencia de errores. La información de viviendas
+                (precios, características, imágenes) es orientativa y puede ser
+                ficticia o estar sujeta a cambios.
+              </p>
+              <ul class="card__list">
+                <li>No se asume responsabilidad por decisiones basadas en el contenido.</li>
+                <li>Se adoptan medidas razonables para mantener el sitio seguro y actualizado.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card" id="enlaces">
+            <h2 class="card__title">Enlaces externos</h2>
+            <div class="card__content">
+              <p>
+                Este sitio puede incluir enlaces a recursos de terceros. NextHome
+                no controla dichos sitios y no se responsabiliza de sus
+                contenidos, políticas o prácticas.
+              </p>
+            </div>
+          </article>
+
+          <article class="card" id="privacidad">
+            <h2 class="card__title">Privacidad y protección de datos</h2>
+            <div class="card__content">
+              <p>
+                El tratamiento de datos personales (si los hubiera) se describe
+                en la página de <a href="politica-privacidad.html">Política de privacidad</a>.
+                Se recomienda no enviar información sensible a través de los
+                formularios.
+              </p>
+            </div>
+          </article>
+
+          <article class="card" id="jurisdiccion">
+            <h2 class="card__title">Legislación y jurisdicción</h2>
+            <div class="card__content">
+              <p>
+                Con carácter general, este aviso se interpreta conforme a la
+                legislación española. Para cualquier controversia, las partes se
+                someten a los juzgados y tribunales que resulten legalmente
+                competentes.
+              </p>
+              <p class="card__note">
+                Nota: al tratarse de un proyecto académico, no existe relación
+                contractual real.
+              </p>
+            </div>
+          </article>
+
+          <article class="card" id="contacto">
+            <h2 class="card__title">Contacto</h2>
+            <div class="card__content">
+              <p>
+                Para consultas relacionadas con el funcionamiento del sitio o la
+                documentación del proyecto:
+              </p>
+              <ul class="card__list">
+                <li><strong>Email:</strong> contacto@nexthome.local</li>
+                <li><strong>Página:</strong> <a href="contacto.html">Formulario de contacto</a></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER (igual que index, centrado) -->
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <span class="footer__icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M3 10.5L12 3l9 7.5"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M5 9.8V21h14V9.8"
+                stroke="#2F80ED"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+          <span class="footer__name">NextHome</span>
+        </div>
+
+        <nav class="footer__nav" aria-label="Enlaces del pie">
+          <a href="index.html">Inicio</a>
+          <a href="catalogo-vivienda.html">Viviendas</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="aviso-legal.html">Aviso legal</a>
+          <a href="politica-privacidad.html">Política de privacidad</a>
+        </nav>
+      </div>
+
+      <div class="container footer__bottom">
+        <p>© 2025 NextHome. Todos los derechos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/js/aviso-legal.js"></script>
+  </body>
+</html>
